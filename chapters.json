@@ -1,0 +1,142 @@
+[
+  {
+    "file": "README.md",
+    "title": "Error Control Coding: Fundamentals and Applications",
+    "part": "Overview"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. Reliability across a noisy link",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Algebra for small channel-code examples",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Reasoning about binary blocks",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Short codes as building blocks",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Rotation-structured codes",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Fixed binary BCH systems",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Working with symbol errors",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Voting and geometric code families",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. Treating a block as a trellis",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Reading soft confidence responsibly",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Codes with encoder memory",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Whole-path and symbol decisions",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch13.md",
+    "title": "13. Alternatives to full trellis search",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch14.md",
+    "title": "14. Using reliability in trellis receivers",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch15.md",
+    "title": "15. Combining multiple layers of protection",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch16.md",
+    "title": "16. Turbo coding and its iterative receiver",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch17.md",
+    "title": "17. Sparse parity checks for noisy links",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch18.md",
+    "title": "18. Signal constellations constrained by a trellis",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch19.md",
+    "title": "19. Modulation with constraints across blocks",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch20.md",
+    "title": "20. Protecting blocks from clustered damage",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch21.md",
+    "title": "21. Streaming redundancy against bursts",
+    "part": "Chapters"
+  },
+  {
+    "file": "ch22.md",
+    "title": "22. Recovery by feedback and retransmission",
+    "part": "Chapters"
+  },
+  {
+    "file": "chA.md",
+    "title": "Appendix A. Reading finite-field reference tables",
+    "part": "Appendices"
+  },
+  {
+    "file": "chB.md",
+    "title": "Appendix B. Interpreting polynomial reference entries",
+    "part": "Appendices"
+  },
+  {
+    "file": "chC.md",
+    "title": "Appendix C. Interpreting BCH reference parameters",
+    "part": "Appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable examples",
+    "part": "Companion"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and edition checks",
+    "part": "Companion"
+  }
+]
